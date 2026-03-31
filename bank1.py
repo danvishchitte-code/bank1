@@ -1,3 +1,6 @@
+
+print("Welcome to the Bank Account Management System")
+
 class exception(Exception):
     pass 
 
